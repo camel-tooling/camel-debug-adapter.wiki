@@ -138,9 +138,4 @@ We have seen one way to debug a Camel route textually which is part of a test. Y
 - Requires modification of test code to activate JMX
 - Requires modification of test code to ensure debugger is ready on first route execution in the test
 - Cannot use [Camel test Java Debugger](https://camel.apache.org/manual/debugger.html#_debugging_camel_routes)
-
-Stay tuned as I expect several of these limitations to be overcome in following weeks.
-
-# What's next
-
-You can submit your enhancement requests on the [VS Code client for Debug Adapter for Camel](https://github.com/camel-tooling/camel-dap-client-vscode/issues) or in the [Red Hat Jira](https://issues.redhat.com/browse/FUSETOOLS2). Feel free to upvote or comment existing ones too and to provide Pull Requests if you are interested.
+. See [CAMEL-18214](https://issues.apache.org/jira/browse/CAMEL-18214)
