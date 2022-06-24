@@ -98,7 +98,7 @@ The following VS Code task must be created in the `.vscode/tasks.json` file:
 
 It allows to start the test with `camel-debug` on the classpath.
 
-## VSCode Launch configuration
+## VS Code Launch configuration
 
 The following launch configuration must be created in the `.vscode/launch.json`:
 
