@@ -1,4 +1,5 @@
-* [How to use Camel textual Route Debugger when executing Camel test in VS Code](https://www.youtube.com/watch?v=be8XajY5G84)
+* [How to use Camel Textual Route Debugger when executing Camel test in VS Code - Camel 3.18+](https://www.youtube.com/watch?v=_hKIg81WJUs)
+* [How to use Camel textual Route Debugger when executing Camel test in VS Code with Camel 3.17](https://www.youtube.com/watch?v=be8XajY5G84)
 * [How to use conditional breakpoint for Camel Textual Route in VS Code 0 3 0+](https://www.youtube.com/watch?v=38Q1CDZm5SI)
 * [How to debug Camel textual route for Camel Quarkus 2.8+ in VS Code](https://www.youtube.com/watch?v=owNhWxf42qk)
 * [Start with JBang and Camel debug with a built-in single-command in VS Code](https://www.youtube.com/watch?v=IGoq3JmAN8g)
